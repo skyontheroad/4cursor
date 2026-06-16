@@ -6,11 +6,6 @@ const currencyFormatter = new Intl.NumberFormat("en-US", {
   maximumFractionDigits: 0
 });
 
-const percentFormatter = new Intl.NumberFormat("en-US", {
-  style: "percent",
-  maximumFractionDigits: 1
-});
-
 const fieldGroups = [
   {
     title: "생활비 목표",
@@ -111,10 +106,6 @@ const printButton = document.querySelector("#print-button");
 
 function formatCurrency(value) {
   return currencyFormatter.format(Math.round(value || 0));
-}
-
-function formatNumber(value) {
-  return new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 }).format(Math.round(value || 0));
 }
 
 function formatFieldValue(key, value) {
