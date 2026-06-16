@@ -1,0 +1,16 @@
+{
+  "name": "retirement-housing-dashboard",
+  "version": "1.0.0",
+  "description": "Korean retirement housing scenario dashboard for Orange County planning.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "retirement",
+    "housing",
+    "dashboard",
+    "korean"
+  ],
+  "license": "MIT"
+}
