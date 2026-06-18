@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>오렌지카운티 은퇴 주택 전략 대시보드</title>
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="topbar" aria-label="대시보드">
+        <a href="#inputs">입력</a>
+        <a href="#scenarios">시나리오</a>
+        <a href="#advisor">전문가 체크리스트</a>
+      </nav>
+      <div class="hero-grid">
+        <section>
+          <p class="eyebrow">California Orange County retirement planning</p>
+          <h1>집을 생활비와 가족 승계에 어떻게 활용할지 비교하세요</h1>
+          <p class="hero-copy">
+            SSA와 pension 월 $2,000만으로 생활이 부족할 때, 거의 payoff가 끝난 집을
+            보유할지, 아들이 loan으로 살지, 일부 임대할지, trust로 정리할지 한 화면에서
+            비교하는 도구입니다.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#inputs">내 숫자로 계산하기</a>
+            <button id="print-button" type="button" class="secondary-button">PDF로 저장/인쇄</button>
+          </div>
+        </section>
+        <aside class="hero-card" aria-label="중요 안내">
+          <h2>중요 안내</h2>
+          <p>
+            이 대시보드는 의사결정을 준비하기 위한 교육용 계산기입니다. 세금, trust,
+            probate, Medi-Cal, mortgage, Prop 19 판단은 CPA, estate planning attorney,
+            lender와 반드시 확인하세요.
+          </p>
+          <dl>
+            <div>
+              <dt>지역</dt>
+              <dd>California / Orange County</dd>
+            </div>
+            <div>
+              <dt>업데이트</dt>
+              <dd id="last-updated">-</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel summary-panel" aria-labelledby="summary-title">
+        <div class="section-heading">
+          <p class="eyebrow">Snapshot</p>
+          <h2 id="summary-title">현재 입력값 요약</h2>
+        </div>
+        <div id="summary" class="metric-grid"></div>
+      </section>
+
+      <section id="inputs" class="panel" aria-labelledby="inputs-title">
+        <div class="section-heading">
+          <p class="eyebrow">Inputs</p>
+          <h2 id="inputs-title">계산에 사용할 숫자</h2>
+          <p>
+            정확한 결론보다 “어떤 조건이 나에게 유리한지”를 찾는 데 초점을 둡니다.
+            세율과 비용률은 보수적으로 바꿔 보세요.
+          </p>
+        </div>
+        <form id="planner-form">
+          <div class="form-actions">
+            <button id="reset-button" type="button" class="secondary-button">기본값으로 되돌리기</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel insights-panel" aria-labelledby="insight-title">
+        <div class="section-heading">
+          <p class="eyebrow">Recommendation</p>
+          <h2 id="insight-title">현재 조건에서 보이는 방향</h2>
+        </div>
+        <div id="insights" class="insights"></div>
+      </section>
+
+      <section id="scenarios" class="panel" aria-labelledby="scenarios-title">
+        <div class="section-heading">
+          <p class="eyebrow">Scenario comparison</p>
+          <h2 id="scenarios-title">6가지 선택지 비교</h2>
+          <p>
+            점수는 월 현금흐름, 유동성, 아들의 집 승계 가능성, 세금 drag, 복잡도를 단순
+            가중한 참고값입니다.
+          </p>
+        </div>
+        <div id="scenario-list" class="scenario-grid"></div>
+      </section>
+
+      <section class="panel detail-panel" aria-labelledby="detail-title">
+        <div class="section-heading">
+          <p class="eyebrow">Deep dive</p>
+          <h2 id="detail-title">선택지 상세 보기</h2>
+        </div>
+        <div id="detail-panel"></div>
+      </section>
+
+      <section id="advisor" class="panel advisor-panel" aria-labelledby="advisor-title">
+        <div class="section-heading">
+          <p class="eyebrow">Advisor checklist</p>
+          <h2 id="advisor-title">전문가와 확인할 핵심 이슈</h2>
+          <p>
+            이 목록을 CPA, estate planning attorney, mortgage lender와의 상담 메모로
+            가져가면 논의를 빠르게 시작할 수 있습니다.
+          </p>
+        </div>
+        <ul id="checklist" class="checklist"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        교육용 도구이며 법률, 세무, 투자, mortgage 조언이 아닙니다. 실제 계약이나
+        소유권 이전 전에는 전문가 검토를 받으세요.
+      </p>
+    </footer>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
